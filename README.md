@@ -102,6 +102,8 @@ npm run clean && npm run build
 npm run dev
 ```
 
+The build also generates `robots.txt` and `sitemap.xml`. After deployment, submit `https://blog.fullsize.cn/sitemap.xml` to Google Search Console and Bing Webmaster Tools. Prefer a specific `description` in each post and set `updated` only for actual content revisions. Empty posts are marked `noindex`. Verified Notion mirrors are mapped to their originals by Notion ID in `tools/search-policy.js`: both URLs remain reachable, but only the original is listed in the sitemap.
+
 ### Sync from Notion
 
 `notion-sync.config.cjs` defines property mappings, publication statuses, and output directories. Set the `NOTION_TOKEN` and `NOTION_DATABASE_ID` environment variables and grant the Notion integration access to the target database before running the sync. In GitHub Actions, store these values as Repository Secrets with the same names.

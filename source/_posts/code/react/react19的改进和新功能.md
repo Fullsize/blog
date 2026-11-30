@@ -1,5 +1,6 @@
 ---
-title: react19 的改进和新功能
+title: React 19 的改进与新功能
+description: 以提交表单为例，对比 React 19 引入 Actions 前后的写法，了解如何处理请求的等待状态、错误和乐观更新。
 date: 2025-03-20 19:36
 tags:
   - react

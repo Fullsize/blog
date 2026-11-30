@@ -1,5 +1,6 @@
 ---
-title: vue 中 watch 和 computed 的区别
+title: Vue 中 watch 和 computed 的区别
+description: 用姓名拼接和数据变化后的异步操作两个场景，区分 Vue 的 computed 和 watch：前者缓存派生值，后者在数据变化时执行副作用。
 date: 2025-03-20 19:35
 tags:
   - vue

@@ -4,8 +4,8 @@
 
 # Site
 title: 无涯
-subtitle: "无涯的博客"
-description: "我将会在这里分享学习到的知识，工作上的问题，生活中的感悟"
+subtitle: "前端开发与工程实践"
+description: "无涯是前端工程师 fullsize 的个人技术博客，记录 JavaScript、React、Vue 和 CSS 的开发实践，以及 Docker 部署、持续集成和日常故障排查。"
 keywords:
 author: fullsize
 language: zh-CN
@@ -20,7 +20,7 @@ url: https://blog.fullsize.cn/
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
-  trailing_index: true # Set to false to remove trailing 'index.html' from permalinks
+  trailing_index: false # 对外统一使用目录网址，已有文章路径不变
   trailing_html: true # Set to false to remove trailing '.html' from permalinks
 
 # Directory
@@ -90,7 +90,7 @@ meta_generator: true
 date_format: YYYY-MM-DD
 time_format: HH:mm:ss
 ## updated_option supports 'mtime', 'date', 'empty'
-updated_option: "mtime"
+updated_option: "empty" # 仅发布显式 updated，避免每次 CI 检出都刷新文章修改时间
 
 # Pagination
 ## Set per_page to 0 to disable pagination

@@ -100,6 +100,8 @@ npm run clean && npm run build
 npm run dev
 ```
 
+构建同时生成 `robots.txt` 和 `sitemap.xml`。部署后，可在 Google Search Console 和 Bing Webmaster Tools 提交 `https://blog.fullsize.cn/sitemap.xml`。文章优先使用 front matter 的 `description`；仅在内容确实修订时填写 `updated`。空正文不会进入索引；已核实的 Notion 镜像在 `tools/search-policy.js` 按 Notion ID 对应原文，保留两条访问路径，只把原文列入站点地图。
+
 ### 从 Notion 同步
 
 同步规则位于 `notion-sync.config.cjs`，包括属性映射、发布状态和输出目录。运行前需设置环境变量 `NOTION_TOKEN` 与 `NOTION_DATABASE_ID`，并授予 Notion 集成访问目标数据库的权限。GitHub Actions 中使用同名 Repository Secrets 保存这些值。

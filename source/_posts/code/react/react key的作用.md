@@ -1,5 +1,6 @@
 ---
-title: react key的作用
+title: React 列表中的 key 有什么作用？
+description: 列表重新排序后，为什么输入框的状态可能跑到另一行？从 React 如何匹配列表项说起，比较稳定 ID、数组下标和随机 key 的区别。
 date: 2020-12-08
 tags:
   - javascript
